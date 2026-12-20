@@ -34,7 +34,7 @@ class ekran(QWidget):
         if self.year_input.text().isdigit() == False:
             QMessageBox.warning(self,"error", "Yil raqam bo'lishi kerak!")
             return None
-
+        
         film = {
           "title": self.title_input.text(),
           "director": self.director_input.text(),
